@@ -58,11 +58,12 @@ make build
 
 `numba-cfunc-compiler` has linting and auto formatting.
 
-| Language | Linter      | Autoformatter | Description |
-| :------- | :---------- | :------------ | :---------- |
-| Python   | `ruff`      | `ruff`        | Style       |
-| Markdown | `mdformat`  | `mdformat`    | Style       |
-| Markdown | `codespell` |               | Spelling    |
+| Language | Linter         | Autoformatter  | Description |
+| :------- | :------------- | :------------- | :---------- |
+| Python   | `ruff`         | `ruff`         | Style       |
+| C++      | `clang-format` | `clang-format` | Style       |
+| Markdown | `mdformat`     | `mdformat`     | Style       |
+| Markdown | `codespell`    |                | Spelling    |
 
 **Python Linting**
 
@@ -74,6 +75,18 @@ make lint-py
 
 ```bash
 make fix-py
+```
+
+**C++ Linting**
+
+```bash
+make lint-cpp
+```
+
+**C++ Autoformatting**
+
+```bash
+make fix-cpp
 ```
 
 **Documentation Linting**

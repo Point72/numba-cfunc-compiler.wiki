@@ -11,6 +11,9 @@ Notes for editors:
 **Get Started**
 
 *   [Installation](Installation)
+
+**For Contributors**
+
 *   [Contributing](Contribute)
 *   [Development Setup](Local-Development-Setup)
 *   [Build from Source](Build-from-Source)
